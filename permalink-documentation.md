@@ -4,3 +4,7 @@ By starting the mainpage of the app you can make request for example like:
 ```
 http://localhost:3000/?zoomlevel=8
 ```
+#### Parameters
+You can use the following parameters to specify your request:
+* zoomlevel
+  * change the zoomlevel of the shown map extension
