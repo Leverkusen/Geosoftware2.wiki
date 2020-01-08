@@ -14,7 +14,7 @@ Base URL of the API is `http://<domain>/api/v1/`
 ### 2.1 GET all weatherevents
 #### Request
 ```
-/dwd/
+GET /dwd/
 ```
 #### Response
 ```
@@ -30,7 +30,7 @@ HTTP 1.1 200 OK
 ### 2.1 GET all tweets with geotag from Twitter API
 #### Request
 ```
-/twitter/
+GET /twitter/
 ```
 #### Response
 ```
