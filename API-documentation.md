@@ -12,11 +12,11 @@ Base URL of the API is `http://<domain>/api/v1/`
 
 # 2 weatherevents in Germany from DWD (Deutscher Wetterdienst)
 ### 2.1 GET all weatherevents
-## Request
+#### Request
 ```
 /dwd/
 ```
-## Response
+#### Response
 ```
 HTTP 1.1 200 OK
 {"weatherevents":[
@@ -28,11 +28,11 @@ HTTP 1.1 200 OK
 
 # 2 Twitter
 ### 2.1 GET all tweets with geotag from Twitter API
-## Request
+#### Request
 ```
 /twitter/
 ```
-## Response
+#### Response
 ```
 HTTP 1.1 200 OK
 {"tweets":[
