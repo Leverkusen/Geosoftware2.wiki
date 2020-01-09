@@ -12,11 +12,16 @@ Base URL of the API is `http://<domain>/api/v1/`
 
 # 1 weatherevents in Germany from DWD (Deutscher Wetterdienst)
 ### 1.1 GET all weatherevents
+This endpoint gives extreme weather data from DWD (Deutscher Wetterdienst) for whole Germany.
+It gives polygons of citys and districst in which extreme weathers are predicted.
+For more information see [link folgt](https://www.dwd.de/DE/Home/home_node.html).
 #### Request
 ```
-GET /dwd/
+GET /dwd/events
 ```
 #### Response
+
+on success:
 ```
 HTTP 1.1 200 OK
 {"weatherevents":[
@@ -25,14 +30,22 @@ HTTP 1.1 200 OK
  ]
 }
 ```
-
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
 # 2 Twitter
 ### 2.1 GET all tweets with geotag from Twitter API
 #### Request
 ```
-GET /twitter/
+POST /twitter/tweets
 ```
 #### Response
+```
+on success:
 ```
 HTTP 1.1 200 OK
 {"tweets":[
@@ -41,6 +54,37 @@ HTTP 1.1 200 OK
  ]
 }
 ```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
 
 ### 2.2 GET all tweets with geotag and in a weather event
 # 3 Instagram
+### 3.1 GET all Instagram posts from Instagram API
+#### Request
+This endpoint gives all Instagram post from all users of which we have the token.
+```
+POST /instagram/post
+```
+#### Response
+```
+on success:
+```
+HTTP 1.1 200 OK
+{"tweets":[
+  {
+  }
+ ]
+}
+```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
