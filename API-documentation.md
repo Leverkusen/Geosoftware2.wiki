@@ -46,7 +46,7 @@ If the Twitter API is not accessible, the endpoint should response cashed data, 
 POST /twitter/tweets
 ```
 #### Response
-```
+
 on success:
 ```
 HTTP 1.1 200 OK
