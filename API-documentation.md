@@ -72,7 +72,7 @@ This endpoint gives all Instagram post from all users of which we have the token
 POST /instagram/post
 ```
 #### Response
-```
+
 on success:
 ```
 HTTP 1.1 200 OK
