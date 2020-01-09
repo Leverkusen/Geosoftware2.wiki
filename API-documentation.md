@@ -43,3 +43,4 @@ HTTP 1.1 200 OK
 ```
 
 ### 2.2 GET all tweets with geotag and in a weather event
+# 3 Instagram
