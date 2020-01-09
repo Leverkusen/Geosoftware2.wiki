@@ -39,6 +39,8 @@ HTTP 1.1 500 Internal Server Error
 ```
 # 2 Twitter
 ### 2.1 GET all tweets with geotag from Twitter API
+This endpoint gives all tweets from the twitter API in Germany that are geolocated.
+If the Twitter API is not accessible, the endpoint should response cashed data, if available.
 #### Request
 ```
 POST /twitter/tweets
@@ -59,10 +61,9 @@ on failure/error:
 HTTP 1.1 500 Internal Server Error
 {
  error_message: <String>
+ wenn gecashte Daten in der DB liegen, sollen diese aufgerufen werden
 }
 ```
-
-### 2.2 GET all tweets with geotag and in a weather event
 # 3 Instagram
 ### 3.1 GET all Instagram posts from Instagram API
 #### Request
