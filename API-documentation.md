@@ -10,8 +10,8 @@ Version 1.0 (v1)
 
 Base URL of the API is `http://<domain>/api/v1/`
 
-# 2 weatherevents in Germany from DWD (Deutscher Wetterdienst)
-### 2.1 GET all weatherevents
+# 1 weatherevents in Germany from DWD (Deutscher Wetterdienst)
+### 1.1 GET all weatherevents
 #### Request
 ```
 GET /dwd/
