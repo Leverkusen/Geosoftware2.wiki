@@ -126,14 +126,86 @@ HTTP 1.1 500 Internal Server Error
 #### Request
 This endpoint gives all Instagram post from all users of which we have the token.
 ```
-POST /instagram/post
+GET /instagram/posts
 ```
 #### Response
 
 on success:
 ```
 HTTP 1.1 200 OK
-{"tweets":[
+{"instagram":[
+  {
+  }
+ ]
+}
+```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
+### 3.1 GET userdata from database
+#### Request
+This endpoint
+```
+GET /instagram/:user
+```
+#### Response
+
+on success:
+```
+HTTP 1.1 200 OK
+{"instagram":[
+  {
+  }
+ ]
+}
+```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
+### 3.3 PUT a Instagram User Data to Database
+#### Request
+This endpoint puts a user from the database
+```
+PUT /instagram/:user
+```
+#### Response
+
+on success:
+```
+HTTP 1.1 200 OK
+{"instagram":[
+  {
+  }
+ ]
+}
+```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
+### 3.4 DELETE a Instagram User Data from Database
+#### Request
+This endpoint deletes a user from the database
+```
+DELETE /instagram/:user
+```
+#### Response
+
+on success:
+```
+HTTP 1.1 200 OK
+{"instagram":[
   {
   }
  ]
