@@ -99,11 +99,11 @@ If the Twitter API is not accessible: the endpoint should response cashed data, 
 POST /twitter/:language/:keyword
 ```
 possible values for :language
-|     value    | meaning         |
-| ------------- |:-------------:|
-| englisch      | only englisch tweets |
-| german    | only german tweets      |
-| all | all tweets without language filter      |
+     value    | meaning
+ ------------- |-------------
+ englisch      | only englisch tweets 
+german    | only german tweets      
+ all | all tweets without language filter      
 #### Response
 
 on success:
