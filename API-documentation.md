@@ -122,6 +122,7 @@ HTTP 1.1 500 Internal Server Error
 }
 ```
 # 3 Instagram
+# NOT YET IMPLEMENTED
 ### 3.1 GET all Instagram posts from Instagram API
 #### Request
 This endpoint gives all Instagram post from all users of which we have the token.
