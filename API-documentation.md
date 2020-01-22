@@ -171,14 +171,14 @@ GET /flickr/public
 on success:
 ```
 HTTP 1.1 200 OK
-{public-photos:
+{"public-photos":
 [{
-  photo_id:"",
-  user_id:"",
-  title: "",
-  description: "",
-  tags: ["","",...],
-  url: "http://www.flickr.com/photos/..."
+  "photo_id":"",
+  "user_id":"",
+  "title": "",
+  "description": "",
+  "tags": ["","",...],
+  "url": "http://www.flickr.com/photos/..."
  },
  {
   ...
@@ -204,7 +204,7 @@ GET /flickr/group/:group
 on success:
 ```
 HTTP 1.1 200 OK
-{public-photos:
+{"group-photos":
 [{{}
 
 }
