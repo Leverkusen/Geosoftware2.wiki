@@ -125,67 +125,64 @@ HTTP 1.1 500 Internal Server Error
 # NOT YET IMPLEMENTED
 ### 3.1 GET all Instagram posts from Instagram API
 #### Request
-This endpoint gives all Instagram post from all users of which we have the token.
+This endpoint gives all Instagram post from all users of which the app has got the Instagram-token.
 ```
 GET /instagram/posts
 ```
 #### Response
+not yet implemented
 
-on success:
-```
-HTTP 1.1 200 OK
-{"instagram":[
-  {
-  }
- ]
-}
-```
-on failure/error:
-```
-HTTP 1.1 500 Internal Server Error
-{
- error_message: <String>
-}
-```
-### 3.1 GET userdata from database
+### 3.1 GET users authentication
 #### Request
-This endpoint
+This endpoint gets the authentication by one user.
 ```
 GET /instagram/:user
 ```
 #### Response
+not yet implemented
 
-on success:
-```
-HTTP 1.1 200 OK
-{"instagram":[
-  {
-  }
- ]
-}
-```
-on failure/error:
-```
-HTTP 1.1 500 Internal Server Error
-{
- error_message: <String>
-}
-```
-### 3.3 PUT a Instagram User Data to Database
+### 3.3 PUT a Instagram User authentication
 #### Request
-This endpoint puts a user from the database
+This endpoint puts a users authentication to the app, that the app has access to its data.
 ```
 PUT /instagram/:user
 ```
 #### Response
+not yet implemented
 
+### 3.4 DELETE a Instagram Users authentication 
+#### Request
+This endpoint deletes a users authentication
+```
+DELETE /instagram/:user
+```
+#### Response
+not yet implemented
+
+# 4 Flickr
+### 4.1 GET all Flickr pictures in Germany
+#### Request
+This endpoint gives all public Flickr pictures that has a geotag and is located in Germany. The bbox, set for this request got following coordinates (lower-left corner and upper right corner) 
+
+```
+GET /flickr/public
+```
+#### Response
 on success:
 ```
 HTTP 1.1 200 OK
-{"instagram":[
-  {
-  }
- ]
+{public-photos:
+[{
+  photo_id:"",
+  user_id:"",
+  title: "",
+  description: "",
+  tags: ["","",...],
+  url: "http://www.flickr.com/photos/..."
+ },
+ {
+  ...
+ }]  
 }
 ```
 on failure/error:
@@ -195,22 +192,23 @@ HTTP 1.1 500 Internal Server Error
  error_message: <String>
 }
 ```
-### 3.4 DELETE a Instagram User Data from Database
+
+### 4.2 GET all public photos of a special Flickr group
 #### Request
-This endpoint deletes a user from the database
+This endpoint gets all photos, that are geotagged, public and part of a specific group.
+The group for this project is: 
 ```
-DELETE /instagram/:user
+GET /flickr/group/:group
 ```
 #### Response
-
 on success:
 ```
 HTTP 1.1 200 OK
-{"instagram":[
-  {
-  }
- ]
+{public-photos:
+[{{}
+
 }
+]
 ```
 on failure/error:
 ```
