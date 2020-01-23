@@ -171,7 +171,6 @@ GET /flickr/public
 on success:
 ```
 HTTP 1.1 200 OK
-{"public-photos":
 [{
   "photo_id":"",
   "user_id":"",
@@ -183,7 +182,7 @@ HTTP 1.1 200 OK
  {
   ...
  }]  
-}
+
 ```
 on failure/error:
 ```
