@@ -94,7 +94,7 @@ Furthermore the tweets are filtered by a keyword and by a language
 If the Twitter API is not accessible the endpoint returns the latest cached tweets.
 #### Request
 ```
-POST /twitter/:language/:keyword
+GET /twitter/:language/:keyword
 ```
 possible values for :language
      value    | meaning
