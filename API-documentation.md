@@ -172,12 +172,13 @@ on success:
 ```
 HTTP 1.1 200 OK
 [{
-  "photo_id":"",
-  "user_id":"",
-  "title": "",
-  "description": "",
-  "tags": ["","",...],
-  "url": "http://www.flickr.com/photos/..."
+  "photo_id":String,
+  "user_id":String,
+  "title": String,
+  "description": String,
+  "latitude": String,
+  "longitude": String,
+  "url": String
  },
  {
   ...
@@ -191,6 +192,8 @@ HTTP 1.1 500 Internal Server Error
  error_message: <String>
 }
 ```
+Excample
+"http://www.flickr.com/photos/..."
 
 ### 4.2 GET all public photos of a special Flickr group
 #### Request
@@ -203,11 +206,17 @@ GET /flickr/group/:group
 on success:
 ```
 HTTP 1.1 200 OK
-{"group-photos":
-[{{}
+[{
+  "photo_id":"",
+  "user_id":"",
+  "title": "",
+  "description": "",
+  "url": "http://www.flickr.com/photos/..."
+ },
+ {
+  ...
+ }]  
 
-}
-]
 ```
 on failure/error:
 ```
