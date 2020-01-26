@@ -99,8 +99,8 @@ GET /twitter/:language/:keyword
 possible values for :language
 
   -__englisch:__ only show englisch tweets<br/>
-  -__deutsch:__ only show german tweets</br>
-  -__all:__ all tweets without language filter</br>
+  -__deutsch:__ only show german tweets<br/>
+  -__all:__ all tweets without language filter<br/>
     
 #### Response
 
@@ -168,9 +168,9 @@ This endpoint gives all public Flickr pictures that has a geotag and is located 
 GET /flickr
 ```
 ##### arguments
-  -__bbox__ (required)all tweets without language filter
-  -__reload__ (optional)all tweets without language filter
-  -__group\_id__ (optional)all tweets without language filter
+  -__bbox__ (required)<br/>
+  -__reload__ (optional)<br/>
+  -__group\_id__ (optional)<br/>
     The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.
     Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy 
     String. Following group\_id searches will update this parameter if it's the same picture.
