@@ -169,7 +169,6 @@ GET /flickr
 ```
 ##### arguments
   * __bbox__ (required)<br/>
-   (lower-left corner and upper right corner)
    A comma-delimited list of 4 values defining the Bounding Box of the area that will be searched.  
    The 4 values represent the bottom-left corner of the box and the top-right corner, minimum_longitude, minimum_latitude, maximum_longitude, maximum_latitude.
    Longitude has a range of -180 to 180 , latitude of -90 to 90. Defaults to -180, -90, 180, 90 if not specified.
