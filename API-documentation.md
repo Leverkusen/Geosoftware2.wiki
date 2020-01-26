@@ -168,11 +168,11 @@ This endpoint gives all public Flickr pictures that has a geotag and is located 
 GET /flickr
 ```
 ##### arguments
-  -__bbox__ (required)<br/>
-  -__reload__ (optional)<br/>
-  -__group\_id__ (optional)<br/>
-    ...The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.<br/>
-    ...Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy String. Following group\_id searches will update this parameter if it's the same picture.
+  * __bbox__ (required)<br/>
+  * __reload__ (optional)<br/>
+  * __group\_id__ (optional)<br/>
+   The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.  
+   Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy String. Following group\_id searches will update this parameter if it's the same picture.
 
 #### Response
 on success:
