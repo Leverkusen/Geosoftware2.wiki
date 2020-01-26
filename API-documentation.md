@@ -165,8 +165,17 @@ not yet implemented
 This endpoint gives all public Flickr pictures that has a geotag and is located in Germany. The bbox, set for this request got following coordinates (lower-left corner and upper right corner) 
 
 ```
-GET /flickr/public
+GET /flickr
 ```
+##### arguments
+<ul>
+<li>**bbox** (required)
+</li>
+<li>**reload** (optional)</li>
+<li>**group_id** (optional)
+The id of the group who's pool you which to get the photo list for. The group_id will saved with the picture.
+Default: No group_id. Every public picture in the given bbox will be given and the grou_id will be set to emtpy String. Following group_id searches will update this parameter if it's the same picture.</li>
+</ul>
 #### Response
 on success:
 ```
@@ -194,34 +203,3 @@ HTTP 1.1 500 Internal Server Error
 ```
 Excample
 "http://www.flickr.com/photos/..."
-
-### 4.2 GET all public photos of a special Flickr group
-#### Request
-This endpoint gets all photos, that are geotagged, public and part of a specific group.
-The group for this project is: 
-```
-GET /flickr/group/:group
-```
-#### Response
-on success:
-```
-HTTP 1.1 200 OK
-[{
-  "photo_id":"",
-  "user_id":"",
-  "title": "",
-  "description": "",
-  "url": "http://www.flickr.com/photos/..."
- },
- {
-  ...
- }]  
-
-```
-on failure/error:
-```
-HTTP 1.1 500 Internal Server Error
-{
- error_message: <String>
-}
-```
