@@ -34,7 +34,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error\_message: <String>
+ error_message: <String>
 }
 ```
 ### 1.2 GET precipitation data
@@ -58,7 +58,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error\_message: <String>
+ error_message: <String>
 }
 ```
 # 2 Twitter
@@ -84,7 +84,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error\_message: <String>
+ error_message: <String>
  wenn gecashte Daten in der DB liegen, sollen diese aufgerufen werden
 }
 ```
@@ -98,12 +98,10 @@ GET /twitter/:language/:keyword
 ```
 possible values for :language
 
-<ul>
-<li>english: only show englisch tweets</li>
-<li>deutsch: only show german tweets</li>
-</ul>
+  -__englisch:__ only show englisch tweets<br/>
+  -__deutsch:__ only show german tweets</br>
+  -__all:__ all tweets without language filter</br>
     
- all | all tweets without language filter      
 #### Response
 
 on success:
@@ -170,9 +168,9 @@ This endpoint gives all public Flickr pictures that has a geotag and is located 
 GET /flickr
 ```
 ##### arguments
-  -__bbox__ (required)
-  -__reload__ (optional)
-  -__group\_id__ (optional)
+  -__bbox__ (required)all tweets without language filter
+  -__reload__ (optional)all tweets without language filter
+  -__group\_id__ (optional)all tweets without language filter
     The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.
     Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy 
     String. Following group\_id searches will update this parameter if it's the same picture.
