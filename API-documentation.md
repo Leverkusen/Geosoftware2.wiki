@@ -98,9 +98,9 @@ GET /twitter/:language/:keyword
 ```
 possible values for :language
 
-  -__englisch:__ only show englisch tweets<br/>
-  -__deutsch:__ only show german tweets<br/>
-  -__all:__ all tweets without language filter<br/>
+  * __englisch:__ only show englisch tweets
+  * __deutsch:__ only show german tweets
+  * __all:__ all tweets without language filter
     
 #### Response
 
