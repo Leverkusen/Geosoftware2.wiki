@@ -160,16 +160,28 @@ DELETE /instagram/:user
 not yet implemented
 
 # 4 Flickr
-### 4.1 GET all Flickr pictures in Germany
+### 4.1 GET public pictures from Flickr
 #### Request
-This endpoint gives all public Flickr pictures that has a geotag and is located in Germany. The bbox, set for this request got following coordinates (lower-left corner and upper right corner) 
+This endpoint gives all public Flickr pictures that has a geotag. The bbox (lower-left corner and upper right corner) 
 
 ```
 GET /flickr
 ```
 ##### arguments
   * __bbox__ (required)<br/>
-  * __reload__ (optional)<br/>
+   (lower-left corner and upper right corner)
+   A comma-delimited list of 4 values defining the Bounding Box of the area that will be searched.  
+
+   The 4 values represent the bottom-left corner of the box and the top-right corner, minimum_longitude, minimum_latitude, maximum_longitude, maximum_latitude.
+
+   Longitude has a range of -180 to 180 , latitude of -90 to 90. Defaults to -180, -90, 180, 90 if not specified.
+
+   Unlike standard photo queries, geo (or bounding box) queries will only return 250 results per page.
+
+   Geo queries require some sort of limiting agent in order to prevent the database from crying. This is basically like the check against "parameterless searches" for queries without a geo component.
+
+   A tag, for instance, is considered a limiting agent as are user defined min_date_taken and min_date_upload parameters — If no limiting factor is passed we return only photos added in the last 12 hours (though we may extend the limit in the future). 
+  * __reload__ (optional)
   * __group\_id__ (optional)<br/>
    The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.  
    Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy String. Following group\_id searches will update this parameter if it's the same picture.
