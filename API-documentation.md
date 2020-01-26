@@ -171,16 +171,12 @@ GET /flickr
   * __bbox__ (required)<br/>
    (lower-left corner and upper right corner)
    A comma-delimited list of 4 values defining the Bounding Box of the area that will be searched.  
-
    The 4 values represent the bottom-left corner of the box and the top-right corner, minimum_longitude, minimum_latitude, maximum_longitude, maximum_latitude.
-
    Longitude has a range of -180 to 180 , latitude of -90 to 90. Defaults to -180, -90, 180, 90 if not specified.
-
    Unlike standard photo queries, geo (or bounding box) queries will only return 250 results per page.
-
    Geo queries require some sort of limiting agent in order to prevent the database from crying. This is basically like the check against "parameterless searches" for queries without a geo component.
-
-   A tag, for instance, is considered a limiting agent as are user defined min_date_taken and min_date_upload parameters — If no limiting factor is passed we return only photos added in the last 12 hours (though we may extend the limit in the future). 
+   A tag, for instance, is considered a limiting agent as are user defined min_date_taken and min_date_upload parameters — If no limiting factor is passed we return only photos added in the last 12 hours (though we may extend the limit in the future).
+   This endpoint uses the [flickr.photos.search Function](https://www.flickr.com/services/api/flickr.photos.search.html) of the [Flickr API](https://www.flickr.com/services/api)
   * __reload__ (optional)
   * __group\_id__ (optional)<br/>
    The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.  
