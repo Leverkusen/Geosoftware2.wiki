@@ -14,7 +14,7 @@ Base URL of the API is `http://<domain>/api/v1/`
 ### 1.1 GET all extreme weather events
 This endpoint provides data about extreme weather events in Germany obtained by DWD ("Deutscher Wetterdienst").
 It returns polygons of those districts for which extreme weather phenomenons are predicted. 
-For more information see [DWD](https://www.dwd.de/DE/Home/home\_node.html).
+For more information see [DWD](https://www.dwd.de/DE/Home/home_node.html).
 #### Request
 ```
 GET /dwd/warnings
