@@ -14,7 +14,7 @@ Base URL of the API is `http://<domain>/api/v1/`
 ### 1.1 GET all extreme weather events
 This endpoint provides data about extreme weather events in Germany obtained by DWD ("Deutscher Wetterdienst").
 It returns polygons of those districts for which extreme weather phenomenons are predicted. 
-For more information see [DWD](https://www.dwd.de/DE/Home/home_node.html).
+For more information see [DWD](https://www.dwd.de/DE/Home/home\_node.html).
 #### Request
 ```
 GET /dwd/warnings
@@ -34,7 +34,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error_message: <String>
+ error\_message: <String>
 }
 ```
 ### 1.2 GET precipitation data
@@ -58,7 +58,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error_message: <String>
+ error\_message: <String>
 }
 ```
 # 2 Twitter
@@ -84,7 +84,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error_message: <String>
+ error\_message: <String>
  wenn gecashte Daten in der DB liegen, sollen diese aufgerufen werden
 }
 ```
@@ -119,7 +119,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error_message: <String>
+ error\_message: <String>
  wenn gecashte Daten in der DB liegen, sollen diese aufgerufen werden
 }
 ```
@@ -171,24 +171,28 @@ GET /flickr
 ```
 ##### arguments
 <ul>
-<li> **bbox** (required)</li>
-<li> **reload** (optional)</li>
-<li> **group_id** (optional)</li>
-The id of the group who's pool you which to get the photo list for. The group_id will saved with the picture.
-Default: No group_id. Every public picture in the given bbox will be given and the grou_id will be set to emtpy String. Following group_id searches will update this parameter if it's the same picture.
+<li> __bbox__ (required)</li>
+<li> __reload__ (optional)</li>
+<li> __group\_id__ (optional)</li>
 </ul>
+The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.
+Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy String. Following group\_id searches will update this parameter if it's the same picture.
+
 #### Response
 on success:
 ```
 HTTP 1.1 200 OK
 [{
-  "photo_id":String,
-  "user_id":String,
+  "photo\_id":String,
+  "user\_id":String,
+  "user\_name": String
+  "group\_id": String
   "title": String,
   "description": String,
   "latitude": String,
   "longitude": String,
-  "url": String
+  "url": String,
+  "timestamp: Date
  },
  {
   ...
@@ -199,7 +203,7 @@ on failure/error:
 ```
 HTTP 1.1 500 Internal Server Error
 {
- error_message: <String>
+ error\_message: <String>
 }
 ```
 Excample
