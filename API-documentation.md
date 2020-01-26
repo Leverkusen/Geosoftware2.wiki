@@ -172,9 +172,9 @@ GET /flickr
 <li>**bbox** (required)
 </li>
 <li>**reload** (optional)</li>
-<li>**group_id** (optional)
+<li>**group_id** (optional)</li>
 The id of the group who's pool you which to get the photo list for. The group_id will saved with the picture.
-Default: No group_id. Every public picture in the given bbox will be given and the grou_id will be set to emtpy String. Following group_id searches will update this parameter if it's the same picture.</li>
+Default: No group_id. Every public picture in the given bbox will be given and the grou_id will be set to emtpy String. Following group_id searches will update this parameter if it's the same picture.
 </ul>
 #### Response
 on success:
