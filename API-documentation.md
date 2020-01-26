@@ -180,6 +180,8 @@ GET /flickr
   * __group\_id__ (optional)<br/>
    The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.  
    Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy String. Following group\_id searches will update this parameter if it's the same picture.
+  * __keyword__ (optional)
+   String to search for pictures with a title containing the keyword
 
 #### Response
 on success:
