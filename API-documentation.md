@@ -175,6 +175,9 @@ GET /flickr
    Default: No group_id -> Every public picture in Germany will be returned and the group_id will be set to emtpy String (""). Following group_id searches will update this parameter for elements with the identical photo_id.
   * __keyword__ (optional)
    String to search for pictures with a title or description containing the given keyword.
+  * __location_filter__ (optional) give a parameter that filters the geotagged photos more detailed
+   current supportet values:    
+     * _dwd_: only return photos being inside of a current weather event reported by DWD more see in [1 Weather Warnings in Germany from DWD (Deutscher Wetterdienst)](#1 Weather Warnings in Germany from DWD (Deutscher Wetterdienst))
 
 #### Response
 on success:
@@ -207,7 +210,7 @@ HTTP 1.1 500 Internal Server Error
 #### Excample
   * Request
 ```
-/flickr?group_id=14643952@N25&reload=true
+/flickr?group_id=14643952@N25&reload=true&location_filter=[dwd]
 ```
   * Response
 ```
