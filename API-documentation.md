@@ -177,7 +177,7 @@ GET /flickr
    String to search for pictures with a title or description containing the given keyword.
   * __location_filter__ (optional) give a parameter that filters the geotagged photos more detailed
    current supportet values:    
-     * _dwd_: only return photos being inside of a current weather event reported by DWD more see in [1 Weather Warnings in Germany from DWD [Deutscher Wetterdienst)](#1-Weather-Warnings-in-Germany-from-DWD-(Deutscher-Wetterdienst))
+     * _dwd_: only return photos being inside of a current weather event reported by DWD more see in [1 Weather Warnings in Germany from DWD [Deutscher Wetterdienst](#1-Weather-Warnings-in-Germany-from-DWD-Deutscher-Wetterdienst)
 
 #### Response
 on success:
