@@ -162,26 +162,19 @@ not yet implemented
 # 4 Flickr
 ### 4.1 GET public pictures from Flickr
 #### Request
-This endpoint gives all public Flickr pictures that has a geotag. The bbox (lower-left corner and upper right corner) 
+This endpoint gives all public Flickr pictures that has a geotag and are located in Germany (BoundingBox: '5.98865807458, 47.3024876979, 15.0169958839, 54.983104153' -> lower-left corner and upper right corner).
+It uses the [flickr.photos.search Function](https://www.flickr.com/services/api/flickr.photos.search.html) of the [Flickr API](https://www.flickr.com/services/api) which gives back the ID of a picture. Furthermore the endpoint uses the [flickr.photos.getInfo](https://www.flickr.com/services/api/flickr.photos.getInfo.html) to get details to every picture.
 
 ```
 GET /flickr
 ```
 ##### arguments
-  * __bbox__ (required)<br/>
-   A comma-delimited list of 4 values defining the Bounding Box of the area that will be searched.  
-   The 4 values represent the bottom-left corner of the box and the top-right corner, minimum_longitude, minimum_latitude, maximum_longitude, maximum_latitude.
-   Longitude has a range of -180 to 180 , latitude of -90 to 90. Defaults to -180, -90, 180, 90 if not specified.
-   Unlike standard photo queries, geo (or bounding box) queries will only return 250 results per page.
-   Geo queries require some sort of limiting agent in order to prevent the database from crying. This is basically like the check against "parameterless searches" for queries without a geo component.
-   A tag, for instance, is considered a limiting agent as are user defined min_date_taken and min_date_upload parameters — If no limiting factor is passed we return only photos added in the last 12 hours (though we may extend the limit in the future).
-   This endpoint uses the [flickr.photos.search Function](https://www.flickr.com/services/api/flickr.photos.search.html) of the [Flickr API](https://www.flickr.com/services/api)
-  * __reload__ (optional)
-  * __group\_id__ (optional)<br/>
-   The id of the group who's pool you which to get the photo list for. The group\_id will saved with the picture.  
-   Default: No group\_id. Every public picture in the given bbox will be given and the grou\_id will be set to emtpy String. Following group\_id searches will update this parameter if it's the same picture.
+  * __reload__ (optional)<br/>
+  * __group_id__ (optional)<br/>
+   The ID of the group who's pool you which to get the photo list for. The group_id will saved with the picture. 
+   Default: No group_id -> Every public picture in Germany will be returned and the group_id will be set to emtpy String (""). Following group_id searches will update this parameter for elements with the identical photo_id.
   * __keyword__ (optional)
-   String to search for pictures with a title containing the keyword
+   String to search for pictures with a title or description containing the given keyword.
 
 #### Response
 on success:
@@ -190,8 +183,8 @@ HTTP 1.1 200 OK
 [{
   "photo_id":String,
   "user_id":String,
-  "user_name": String
-  "group_id": String
+  "user_name": String,
+  "group_id": String,
   "title": String,
   "description": String,
   "latitude": String,
@@ -211,5 +204,29 @@ HTTP 1.1 500 Internal Server Error
  error_message: <String>
 }
 ```
-Excample
-"http://www.flickr.com/photos/..."
+#### Excample
+  * Request
+```
+/flickr?group_id=14643952@N25&reload=true
+```
+  * Response
+```
+HTTP 1.1 200 OK
+[{
+  "photo_id":"49443610992",
+  "user_id":"12345678@N00",
+  "user_name": "test_user01",
+  "group_id": "14643952@N25",
+  "title": "Wonderful Picture",
+  "description": "this is the description of a wonderful picture",
+  "latitude":  "47.559322",
+  "longitude": "10.133407",
+  "url": "http://www.flickr.com/photos/...",
+  "timestamp: ISODate("2020-01-01T10:11:12Z")
+ },
+ {
+  ...
+ },
+ ...]  
+
+```
