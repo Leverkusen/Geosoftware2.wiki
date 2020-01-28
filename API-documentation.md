@@ -12,7 +12,7 @@ Base URL of the API is `http://<domain>/api/v1/`
 
 # 1 Weather Warnings in Germany from DWD (Deutscher Wetterdienst)
 ### 1.1 Request warnings
-This endpoint requests weather warnings for each county/district in Germany from DWD's Web Feature Service and stores them in our internal database. 
+This endpoint requests weather warnings for each county/district in Germany from DWD's Web Feature Service and stores them in our internal database. <br>
 (For more information visit the [DWD Geoserver](https://maps.dwd.de/geoserver/web/). [Here](https://maps.dwd.de/geoserver/dwd/wms?service=WMS&version=1.1.0&request=GetMap&layers=dwd%3AWarnungen_Landkreise&bbox=5.0%2C47.0%2C16.0%2C55.25&width=768&height=576&srs=EPSG%3A4326&format=application/openlayers)) you can find a preview of the data.
 #### Request
 ```
