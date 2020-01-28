@@ -11,13 +11,10 @@ Version 1.0 (v1)
 Base URL of the API is `http://<domain>/api/v1/`
 
 # 1 Weather Warnings in Germany from DWD (Deutscher Wetterdienst)
-### 1.1 GET all extreme weather events
-This endpoint provides data about extreme weather events in Germany obtained by DWD ("Deutscher Wetterdienst").
-It returns polygons of those districts for which extreme weather phenomenons are predicted. 
-For more information see [DWD](https://www.dwd.de/DE/Home/home_node.html).
+### 1.1 Request warnings in Germany 
 #### Request
 ```
-GET /dwd/warnings
+POST '/v1/dwd/events/init'
 ```
 #### Response
 
@@ -37,11 +34,10 @@ HTTP 1.1 500 Internal Server Error
  error_message: <String>
 }
 ```
-### 1.2 GET precipitation data
-This endpoint provides data about precipitation in Germany obtained by DWD ("Deutscher Wetterdienst").
+### 1.2 Load warnings from database
 #### Request
 ```
-GET /dwd/radar
+GET 'dwd/events/warnings'
 ```
 #### Response
 
