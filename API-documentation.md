@@ -14,7 +14,7 @@ Base URL of the API is `http://<domain>/api/v1/`
 ### 1.1 Request warnings in Germany 
 #### Request
 ```
-POST '/v1/dwd/events/init'
+POST '/dwd/events/init'
 ```
 #### Response
 
