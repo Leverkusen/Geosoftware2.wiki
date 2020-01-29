@@ -113,12 +113,12 @@ HTTP 1.1 500 Internal Server Error
 }
 ```
 # 3 Twitter
-### 2.1 GET The latest geotagged tweets posted in Germany
-This endpoint provides the latest tweets from the Twitter API in Germany that are geolocated.
-If the Twitter API is not accessible the endpoint returns the latest cached tweets.
+### 2.1 Request the latest geotagged tweets in Germany from Twitter's Search API
+This endpoint provides tweets from Twitter's Search API and stores them in our database. <br> <br>
+For more information visit the [Twitter Search API documentation](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets).
 #### Request
 ```
-GET /twitter/tweets
+POST /twitter/init
 ```
 #### Response
 
@@ -139,19 +139,12 @@ HTTP 1.1 500 Internal Server Error
  wenn gecashte Daten in der DB liegen, sollen diese aufgerufen werden
 }
 ```
-### 2.2 GET The latest geotagged tweets posted in Germany with a certain language and containing a certain keyword
-This endpoint gives all tweets from the twitter API in Germany that are geolocated.
-Furthermore the tweets are filtered by a keyword and by a language
-If the Twitter API is not accessible the endpoint returns the latest cached tweets.
+### 2.2 Load tweets 
+This endpoint provides the latest tweets from our database. The provided tweets will be spatially filtered by including only those which are located within warning locations.
 #### Request
 ```
-GET /twitter/:language/:keyword
+GET /twitter/tweets
 ```
-possible values for :language
-
-  * __englisch:__ only show englisch tweets
-  * __deutsch:__ only show german tweets
-  * __all:__ all tweets without language filter
     
 #### Response
 
