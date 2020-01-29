@@ -217,7 +217,7 @@ It uses the [flickr.photos.search Function](https://www.flickr.com/services/api/
 GET /flickr
 ```
 ##### arguments
-  * __reload__ (optional)<br/>
+  * __reload__ (optional) schould the data be reloaded from the Flickr API or just loaded from our server?<br/>
   * __group_id__ (optional)<br/>
    The ID of the group who's pool you which to get the photo list for. The group_id will saved with the picture. 
    Default: No group_id -> Every public picture in Germany will be returned and the group_id will be set to emtpy String (""). Following group_id searches will update this parameter for elements with the identical photo_id.
