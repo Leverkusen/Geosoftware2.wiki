@@ -37,7 +37,8 @@ HTTP 1.1 500 Internal Server Error
  error_message: <String>
 }
 ```
-### 1.2 Load warnings from database
+### 1.2 Load warnings
+This endpoint loads the data about weather warnings from our internal database.
 #### Request
 ```
 GET 'dwd/events/warnings'
