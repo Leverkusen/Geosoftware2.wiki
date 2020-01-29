@@ -14,7 +14,58 @@ Base URL of the API is `http://<domain>/api/v1/`
 ### 1.1 Request warnings
 This endpoint requests weather warnings for each county/district in Germany from DWD's Web Feature Service and stores them in our internal database. <br><br>
 For more information visit the [DWD Geoserver](https://maps.dwd.de/geoserver/web/). <br><br>
-[Here](https://maps.dwd.de/geoserver/dwd/wms?service=WMS&version=1.1.0&request=GetMap&layers=dwd%3AWarnungen_Landkreise&bbox=5.0%2C47.0%2C16.0%2C55.25&width=768&height=576&srs=EPSG%3A4326&format=application/openlayers) you can find a preview of the data.
+[Here](https://maps.dwd.de/geoserver/dwd/wms?service=WMS&version=1.1.0&request=GetMap&layers=dwd%3AWarnungen_Landkreise&bbox=5.0%2C47.0%2C16.0%2C55.25&width=768&height=576&srs=EPSG%3A4326&format=application/openlayers) you can find a preview of the provided data.
+#### Request
+```
+POST '/dwd/events/init'
+```
+#### Response
+
+on success:
+```
+HTTP 1.1 200 OK
+{"weatherevents":[
+  {
+  }
+ ]
+}
+```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
+### 1.2 Load warnings
+This endpoint loads the data about weather warnings from our internal database.
+#### Request
+```
+GET 'dwd/events/warnings'
+```
+#### Response
+
+on success:
+```
+HTTP 1.1 200 OK
+{"weatherevents":[
+  {
+  }
+ ]
+}
+```
+on failure/error:
+```
+HTTP 1.1 500 Internal Server Error
+{
+ error_message: <String>
+}
+```
+# 2 Radar precipitation data in Germany from DWD (Deutscher Wetterdienst)
+### 1.1 Request precipitation data
+This endpoint requests precipitation data in Germany from DWD's Web Map Service and stores them in our internal database. <br><br>
+For more information visit the [DWD Geoserver](https://maps.dwd.de/geoserver/web/). <br><br>
+[Here](https://maps.dwd.de/geoserver/dwd/wms?service=WMS&version=1.1.0&request=GetMap&layers=dwd%3AFX-Produkt&bbox=-523.462%2C-4658.645%2C376.538%2C-3758.645&width=767&height=768&srs=EPSG%3A1000001&format=application/openlayers) you can find a preview of provided the data.
 #### Request
 ```
 POST '/dwd/events/init'
