@@ -62,6 +62,7 @@ HTTP 1.1 500 Internal Server Error
 }
 ```
 # 2 Radar precipitation data in Germany from DWD (Deutscher Wetterdienst)
+# NOT YET IMPLEMENTED
 ### 1.1 Request precipitation data
 This endpoint requests precipitation data in Germany from DWD's Web Map Service and stores it in our internal database. <br><br>
 For more information visit the [DWD Geoserver](https://maps.dwd.de/geoserver/web/). <br><br>
